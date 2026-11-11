@@ -24,3 +24,15 @@ The catalogue and guides present the same graph in three languages. The identifi
 - [07 · Add an entry or a reading](https://github.com/FINAI-Is-Not-An-Influencer/Aenigma/wiki/EN-07)
 - [08 · Build the site and check a release](https://github.com/FINAI-Is-Not-An-Influencer/Aenigma/wiki/EN-08)
 - [09 · Glossary and frequent questions](https://github.com/FINAI-Is-Not-An-Influencer/Aenigma/wiki/EN-09)
+
+## The network of modules (version 0.2.0)
+
+Since version 0.2.0 Aenigma comprises three modules: Dubium, Trivium and Metrum. The following chapters explain the network, the two new modules, the bridge between ontology and scientometrics, the names, the procedures and the open questions. The [documentation map](https://aenigma.criptasemantica.it/en/documentazione.html) on the site links site, repository and Wiki.
+
+- [10 · Aenigma as a network of modules](https://github.com/FINAI-Is-Not-An-Influencer/Aenigma/wiki/EN-10)
+- [11 · Trivium: the arts and disciplines of the Cripta](https://github.com/FINAI-Is-Not-An-Influencer/Aenigma/wiki/EN-11)
+- [12 · Metrum: measuring research with provenance](https://github.com/FINAI-Is-Not-An-Influencer/Aenigma/wiki/EN-12)
+- [13 · From ontology to scientometrics and back](https://github.com/FINAI-Is-Not-An-Influencer/Aenigma/wiki/EN-13)
+- [14 · The names: enigma, doubt, trivium, measure](https://github.com/FINAI-Is-Not-An-Influencer/Aenigma/wiki/EN-14)
+- [15 · Procedures: adding a module, releasing a version, aligning a vocabulary](https://github.com/FINAI-Is-Not-An-Influencer/Aenigma/wiki/EN-15)
+- [16 · Versions, changes and open questions](https://github.com/FINAI-Is-Not-An-Influencer/Aenigma/wiki/EN-16)

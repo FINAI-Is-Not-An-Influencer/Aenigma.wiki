@@ -24,3 +24,15 @@ Il catalogo e le guide del sito presentano lo stesso grafo in tre lingue. Gli id
 - [07 · Aggiungere una voce o una lettura](https://github.com/FINAI-Is-Not-An-Influencer/Aenigma/wiki/IT-07)
 - [08 · Costruire il sito e collaudare un rilascio](https://github.com/FINAI-Is-Not-An-Influencer/Aenigma/wiki/IT-08)
 - [09 · Glossario e domande frequenti](https://github.com/FINAI-Is-Not-An-Influencer/Aenigma/wiki/IT-09)
+
+## La rete dei moduli (versione 0.2.0)
+
+Dalla versione 0.2.0 Aenigma comprende tre moduli: Dubium, Trivium e Metrum. I capitoli che seguono spiegano la rete, i due moduli nuovi, il ponte fra ontologia e scientometria, i nomi, le procedure e le domande aperte. La [mappa della documentazione](https://aenigma.criptasemantica.it/documentazione.html) sul sito collega sito, repository e Wiki.
+
+- [10 · Aenigma come rete di moduli](https://github.com/FINAI-Is-Not-An-Influencer/Aenigma/wiki/IT-10)
+- [11 · Trivium: le arti e le discipline della Cripta](https://github.com/FINAI-Is-Not-An-Influencer/Aenigma/wiki/IT-11)
+- [12 · Metrum: misurare la ricerca con provenienza](https://github.com/FINAI-Is-Not-An-Influencer/Aenigma/wiki/IT-12)
+- [13 · Dall'ontologia alla scientometria e ritorno](https://github.com/FINAI-Is-Not-An-Influencer/Aenigma/wiki/IT-13)
+- [14 · I nomi: enigma, dubbio, trivio, misura](https://github.com/FINAI-Is-Not-An-Influencer/Aenigma/wiki/IT-14)
+- [15 · Procedure: aggiungere un modulo, rilasciare una versione, allineare un vocabolario](https://github.com/FINAI-Is-Not-An-Influencer/Aenigma/wiki/IT-15)
+- [16 · Versioni, cambiamenti e domande aperte](https://github.com/FINAI-Is-Not-An-Influencer/Aenigma/wiki/IT-16)
